@@ -30,7 +30,22 @@
     {% endunless %}
     <h3>{{ publication.title }}</h3>
     <p class="publication-authors">
-      {% for author in publication.authors %}{% assign highlight_self_role = false %}{% if author.self %}{% if forloop.first or author.corresponding %}{% assign highlight_self_role = true %}{% endif %}{% endif %}<span{% if highlight_self_role %} class="is-highlighted-author"{% endif %}>{{ author.name }}</span>{% if author.self and author.corresponding %}<sup class="author-role" aria-label="Corresponding author / 通讯作者">†</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+      {% for author in publication.authors -%}
+        {%- assign highlight_self_role = false -%}
+        {%- if author.self -%}
+          {%- if forloop.first or author.corresponding -%}
+            {%- assign highlight_self_role = true -%}
+          {%- endif -%}
+        {%- endif -%}
+        <span{% if highlight_self_role %} class="is-highlighted-author"{% endif %}>{{ author.name }}</span>
+        {%- if author.note -%}
+          <span data-lang="en"> ({{ author.note.en | escape }})</span><span data-lang="zh">（{{ author.note.zh | escape }}）</span>
+        {%- endif -%}
+        {%- if author.self and author.corresponding -%}
+          <sup class="author-role" aria-label="Corresponding author / 通讯作者">{{ publication.corresponding_symbol | default: '†' | escape }}</sup>
+        {%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor %}
     </p>
     <div class="publication-meta-row">
       <p class="publication-venue"><em>{{ publication.venue.name }}</em> (<strong>{{ publication.venue.abbr }}</strong>)</p>

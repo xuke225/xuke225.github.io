@@ -1,3 +1,30 @@
+- id: fedmht
+  year: 2027
+  selected: false
+  title: "FedMHT: Tackling Model Heterogeneity in Federated Learning via Evolvable Textual Anchors"
+  corresponding_symbol: "*"
+  authors:
+    - name: "Yeming Zhang"
+      note: { en: "Fourth-year undergraduate", zh: "大四本科生" }
+    - { name: "Wenhao Hu" }
+    - { name: "Pengwei Pan" }
+    - { name: "Ke Xu", self: true, corresponding: true }
+  venue: { name: "AAAI Conference on Artificial Intelligence", abbr: "AAAI" }
+
+- id: register-tokens
+  year: 2027
+  selected: false
+  title: "Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs"
+  corresponding_symbol: "*"
+  authors:
+    - name: "Nihao Niu"
+      note: { en: "Third-year undergraduate", zh: "大三本科生" }
+    - { name: "Jingyuan Zhang" }
+    - { name: "Muyun Wu" }
+    - { name: "ZhiYe Yong" }
+    - { name: "Ke Xu", self: true, corresponding: true }
+  venue: { name: "AAAI Conference on Artificial Intelligence", abbr: "AAAI" }
+
 - id: fedmgl
   year: 2026
   selected: false

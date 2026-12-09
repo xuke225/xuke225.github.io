@@ -1,3 +1,16 @@
+- date: 2026-12-09
+  featured: true
+  title:
+    en: Two papers were accepted by AAAI 2027.
+    zh: 两篇论文被 AAAI 2027 接收。
+  detail:
+    en: >-
+      Yeming Zhang (fourth-year undergraduate) is the first author of “FedMHT: Tackling Model Heterogeneity in Federated Learning via Evolvable Textual Anchors.”
+      Nihao Niu (third-year undergraduate) is the first author of “Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs.”
+    zh: >-
+      大四本科生 Yeming Zhang 是《FedMHT: Tackling Model Heterogeneity in Federated Learning via Evolvable Textual Anchors》的第一作者。
+      大三本科生 Nihao Niu 是《Register Tokens as Content-Independent References for Visual Token Compression in Multimodal LLMs》的第一作者。
+
 - date: 2026-07-10
   featured: true
   title:
